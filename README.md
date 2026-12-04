@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | Mohamed fatheen | **Reg. No.:** | 26006890 |
+| **Name:** | Ratnapala P | **Reg. No.:** | 212225100037 |
 |---|---|---|---|
-| **Date:** |7/10/2026 | **Batch / Section:** |26ODJ102 |
+| **Date:** |4/12/2026 | 
 
 ---
 
